@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-builder",
+  "version": "0.1.0",
+  "description": "Turn past design work into a portfolio that shows decisions: work inventory, decision records, and confidentiality-safe storytelling.",
+  "author": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
+  "keywords": ["portfolio", "case-study", "decision-record", "nda", "career"],
+  "homepage": "https://github.com/Owl-Listener/design-career-skills",
+  "license": "MIT"
+}

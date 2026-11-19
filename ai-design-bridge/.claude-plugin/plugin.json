@@ -1,0 +1,9 @@
+{
+  "name": "ai-design-bridge",
+  "version": "0.1.0",
+  "description": "Move toward AI product design: skills self-assessment, a learning path, and a first self-built tool.",
+  "author": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
+  "keywords": ["ai-design", "career-change", "self-assessment", "learning-path", "career"],
+  "homepage": "https://github.com/Owl-Listener/design-career-skills",
+  "license": "MIT"
+}

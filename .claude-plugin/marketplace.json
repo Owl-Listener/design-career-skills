@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "design-career-skills",
+  "version": "0.1.0",
+  "description": "Skills for designers between jobs: turn past work into a public portfolio, prepare for the search, and map existing skills onto AI product design.",
+  "owner": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
+  "plugins": [
+    { "name": "portfolio-builder", "description": "Turn past design work into a portfolio that shows decisions: work inventory, decision records, and confidentiality-safe storytelling.", "source": "./portfolio-builder", "category": "design" },
+    { "name": "job-search", "description": "Prepare for a design job search: portfolio critique from the hiring side, interview practice, and talking about a redundancy.", "source": "./job-search", "category": "design" },
+    { "name": "ai-design-bridge", "description": "Move toward AI product design: skills self-assessment, a learning path, and a first self-built tool.", "source": "./ai-design-bridge", "category": "design" }
+  ]
+}
