@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.1
+
+### Changed
+
+- The README and the landing page now lead with using the skills in any AI chat, then Gemini CLI, then Claude Code. Workflows are named by the word you type in a chat, with the Claude Code command beside it.
+
 ## 0.2.0
 
 ### Added

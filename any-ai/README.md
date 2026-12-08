@@ -1,10 +1,12 @@
 # Use these skills in any AI chat
 
-You don't need Claude Code or Gemini CLI. Each file in this folder is one part of the collection written out in full, ready to paste into whichever AI you already use.
+Each file in this folder is one part of the collection written out in full, ready to paste into whichever AI you already use: Gemini, ChatGPT, Claude, or any other. You don't need to install anything.
 
 1. Open the file for the part you want and copy all of it. On GitHub, the copy button is at the top right of the file.
 2. Start a new chat with your AI and paste it in. If your AI takes attachments, you can attach the file instead.
 3. Type the name of a workflow, for example `start-portfolio`.
+
+If your AI lets you save standing instructions, such as a Gem, a project, or a custom assistant, put the file there and you won't need to paste it again.
 
 | File | Start with |
 | --- | --- |

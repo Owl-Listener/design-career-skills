@@ -105,8 +105,8 @@ footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--li
 <div class="wrap">
   <header class="hero">
     <h1>You still know how to <mark>do the work.</mark></h1>
-    <p class="lede">Free skills for designers between jobs. They run inside an AI assistant and help you show your past work, run the search week by week, prepare for interviews, and see where your skills fit in AI product design.</p>
-    <p class="meta">14 skills and 7 commands. Open source, MIT licensed. By MC Dean, part of the Designer Skills suite.</p>
+    <p class="lede">Free skills for designers between jobs. They work in whichever AI you already use, whether that's Gemini, ChatGPT, Claude, or another, and help you show your past work, run the search week by week, prepare for interviews, and see where your skills fit in AI product design.</p>
+    <p class="meta">14 skills and 7 workflows. Open source, MIT licensed. By MC Dean, part of the Designer Skills suite.</p>
   </header>
 
   <main class="situations">
@@ -117,7 +117,7 @@ footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--li
       </div>
       <div>
         <p>Answer questions about your past work, one at a time. You get back a portfolio written around the decisions you made, with confidential details removed.</p>
-        <div class="cmd"><code id="c1">/portfolio-builder:start-portfolio</code><button type="button" data-copy="c1">Copy</button></div>
+        <div class="cmd"><code id="c1">start-portfolio</code><button type="button" data-copy="c1">Copy</button></div>
         <ul class="gets">
           <li>An inventory of everything you worked on, including cancelled projects</li>
           <li>Two or three decision records for each of your three strongest projects</li>
@@ -133,9 +133,9 @@ footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--li
       </div>
       <div>
         <p>Write down what you're looking for, get a short list of roles each week, and keep one record of what you decided and why. Every fourth week it reads the record back and tells you what it shows.</p>
-        <div class="cmd"><code id="c6">/search-routine:start-search</code><button type="button" data-copy="c6">Copy</button></div>
-        <div class="cmd"><code id="c7">/search-routine:weekly-review</code><button type="button" data-copy="c7">Copy</button></div>
-        <div class="cmd"><code id="c8">/search-routine:tailor-application</code><button type="button" data-copy="c8">Copy</button></div>
+        <div class="cmd"><code id="c6">start-search</code><button type="button" data-copy="c6">Copy</button></div>
+        <div class="cmd"><code id="c7">weekly-review</code><button type="button" data-copy="c7">Copy</button></div>
+        <div class="cmd"><code id="c8">tailor-application</code><button type="button" data-copy="c8">Copy</button></div>
         <ul class="gets">
           <li>A one-page brief you can hand to any person or AI helping you</li>
           <li>Up to ten roles a week, each with why it fits and why it might not</li>
@@ -152,8 +152,8 @@ footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--li
       </div>
       <div>
         <p>Have your portfolio read the way a hiring manager reads it, then rehearse the interview with feedback after every answer.</p>
-        <div class="cmd"><code id="c2">/job-search:critique-portfolio</code><button type="button" data-copy="c2">Copy</button></div>
-        <div class="cmd"><code id="c3">/job-search:mock-interview</code><button type="button" data-copy="c3">Copy</button></div>
+        <div class="cmd"><code id="c2">critique-portfolio</code><button type="button" data-copy="c2">Copy</button></div>
+        <div class="cmd"><code id="c3">mock-interview</code><button type="button" data-copy="c3">Copy</button></div>
         <ul class="gets">
           <li>A ranked list of what to fix first, quoting your own portfolio</li>
           <li>Practice rounds: portfolio walkthrough, behavioural, live exercise, app critique</li>
@@ -169,7 +169,7 @@ footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--li
       </div>
       <div>
         <p>See which of your existing skills carry over, which partly do, and which are new. Then get a study plan sized to the time you have.</p>
-        <div class="cmd"><code id="c4">/ai-design-bridge:map-my-skills</code><button type="button" data-copy="c4">Copy</button></div>
+        <div class="cmd"><code id="c4">map-my-skills</code><button type="button" data-copy="c4">Copy</button></div>
         <ul class="gets">
           <li>A map of your skills across six areas of AI product design</li>
           <li>A learning path of four to six steps, each finishable in a week</li>
@@ -181,16 +181,19 @@ footer { color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--li
 
   <section class="section">
     <h2>How to start</h2>
-    <p>You don't need to code. The skills run inside Claude Code, an app from Anthropic.</p>
+    <p>You don't need to code, and you don't need a particular AI. There are three ways in.</p>
     <ol class="steps">
-      <li><div><p><strong>Get Claude Code.</strong> Download it from claude.com, sign in, and open it.</p></div></li>
       <li><div>
-        <p><strong>Add this collection.</strong> Type this and press enter.</p>
+        <p><strong>In any AI chat: Gemini, ChatGPT, Claude, or another.</strong> Open the <a href="https://github.com/Owl-Listener/design-career-skills/tree/main/any-ai">any-ai folder</a>, copy the file for the part you want, and paste it into a new chat. Then type one of the words above, for example <code>start-portfolio</code>.</p>
+      </div></li>
+      <li><div>
+        <p><strong>In Gemini CLI.</strong> Each part is also a Gemini CLI extension. The <a href="https://github.com/Owl-Listener/design-career-skills#in-gemini-cli">README</a> has the three lines to copy.</p>
+      </div></li>
+      <li><div>
+        <p><strong>In Claude Code.</strong> Type this and press enter, then type <code>/plugin</code>, open the Discover tab, and tick the parts you want. Each word above becomes a slash command, for example <code>/portfolio-builder:start-portfolio</code>. The <a href="https://github.com/Owl-Listener/design-career-skills#all-workflows">README</a> lists them all.</p>
         <div class="cmd"><code id="c5">/plugin marketplace add Owl-Listener/design-career-skills</code><button type="button" data-copy="c5">Copy</button></div>
       </div></li>
-      <li><div><p><strong>Pick what you want.</strong> Type <code>/plugin</code>, open the Discover tab, tick the plugins you want, and press enter.</p></div></li>
     </ol>
-    <p><strong>Using a different AI?</strong> Every part is also written out as one file you can paste into any AI chat. Open the <a href="https://github.com/Owl-Listener/design-career-skills/tree/main/any-ai">any-ai folder</a>, copy a file, paste it into a new chat, and type the name of a workflow. Gemini CLI is covered too, and the <a href="https://github.com/Owl-Listener/design-career-skills#use-it-in-gemini-cli">README</a> has the steps.</p>
     <p><strong>Want to see what comes back first?</strong> The <a href="https://github.com/Owl-Listener/design-career-skills/tree/main/examples">examples folder</a> has a worked inventory, decision record, critique, brief, and weekly review for an invented designer.</p>
   </section>
 
