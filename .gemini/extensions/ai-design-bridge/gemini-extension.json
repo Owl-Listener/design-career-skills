@@ -1,0 +1,6 @@
+{
+  "name": "ai-design-bridge",
+  "version": "0.1.0",
+  "description": "Move toward AI product design: skills self-assessment, a learning path, and a first self-built tool.",
+  "contextFileName": "GEMINI.md"
+}

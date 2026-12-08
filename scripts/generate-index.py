@@ -36,7 +36,9 @@ END = "<!-- END GENERATED INDEX -->"
 PHASES: list[tuple[str, str, tuple[str, ...]]] = [
     ("Show your work", "Turn past projects into a portfolio that shows how you decide.",
      ("portfolio-builder",)),
-    ("Search", "Get the portfolio reviewed, rehearse interviews, and talk about the layoff.",
+    ("Run the search", "Know what you want, find roles each week, keep track, apply truthfully, and learn from the noes.",
+     ("search-routine",)),
+    ("Get ready to be seen", "Get the portfolio reviewed, rehearse interviews, and talk about the layoff.",
      ("job-search",)),
     ("Move toward AI product design", "See what transfers, plan what to learn, and build a first tool.",
      ("ai-design-bridge",)),
