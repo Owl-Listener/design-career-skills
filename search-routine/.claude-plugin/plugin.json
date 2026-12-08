@@ -1,0 +1,9 @@
+{
+  "name": "search-routine",
+  "version": "0.1.0",
+  "description": "Run a design job search week by week: a one-page brief, a regular watch for roles, a tracker with reasons, truthful tailored applications, and a routine for rejections.",
+  "author": { "name": "MC Dean", "url": "https://marieclairedean.substack.com/" },
+  "keywords": ["job-search", "search-brief", "application-tracker", "cv", "rejection", "career"],
+  "homepage": "https://github.com/Owl-Listener/design-career-skills",
+  "license": "MIT"
+}

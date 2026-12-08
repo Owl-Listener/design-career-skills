@@ -1,0 +1,6 @@
+{
+  "name": "job-search",
+  "version": "0.1.0",
+  "description": "Prepare for a design job search: portfolio critique from the hiring side, interview practice, and talking about a redundancy.",
+  "contextFileName": "GEMINI.md"
+}
