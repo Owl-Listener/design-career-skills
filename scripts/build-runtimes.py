@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the two forms of this collection that are not Claude Code plugins.
+"""Build the forms of this collection for any AI chat and for Gemini CLI.
 
 Run after adding or changing any skill or command:
     python3 scripts/build-runtimes.py

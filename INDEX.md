@@ -4,6 +4,8 @@ Arranged by the situation you're in, not the folder the skill lives in.
 
 Skills are knowledge: you don't invoke them, the agent pulls them in when the work calls for it. Commands are workflows you type, written plugin-then-verb like `/portfolio-builder:start-portfolio`.
 
+In a chat with any AI, paste the file for that part from the [any-ai](./any-ai/) folder and type only the last part of the command, for example "start-portfolio". The longer form with a slash is for Claude Code.
+
 ## Start here
 
 **I've just lost my job and I have nothing to show.**

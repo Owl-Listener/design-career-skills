@@ -1,65 +1,37 @@
 # Design Career Skills
 
-Free skills for designers between jobs. They run inside an AI assistant and help you show your past work, run the search week by week, prepare for interviews, and see where your skills fit in AI product design.
+Free skills for designers between jobs. They work in whichever AI you already use: Gemini, ChatGPT, Claude, or any other. They help you show your past work, run the search week by week, prepare for interviews, and see where your skills fit in AI product design.
 
-**14 skills and 7 commands across 4 plugins.** Part of the [Designer Skills suite](https://github.com/Owl-Listener/designer-skills).
+**14 skills and 7 workflows in 4 parts.** Paste them into any AI chat, or install them in Gemini CLI or Claude Code. Part of the [Designer Skills suite](https://github.com/Owl-Listener/designer-skills).
 
 Not sure where to begin? Read the [skill index](./INDEX.md), which is arranged by the situation you're in. Want to see what comes back before you start? Look at the [examples](./examples/).
 
 ## Try these first
 
-**I have nothing to show.** Answer questions about your past work and get a portfolio folder back.
+Each one is a file you paste into your AI, and then a word you type.
 
-```
-/portfolio-builder:start-portfolio
-```
-
-**The search has no shape.** Write down what you want, get a first list of roles, and set up a tracker.
-
-```
-/search-routine:start-search
-```
-
-**I'm not getting replies.** Have your portfolio read the way a hiring manager reads it.
-
-```
-/job-search:critique-portfolio
-```
-
-**I'm wondering about AI product work.** See what you already have and what to learn.
-
-```
-/ai-design-bridge:map-my-skills
-```
+| If you're thinking | Paste this file | Then type |
+| --- | --- | --- |
+| "I have nothing to show." | [portfolio-builder.md](./any-ai/portfolio-builder.md) | `start-portfolio` |
+| "The search has no shape." | [search-routine.md](./any-ai/search-routine.md) | `start-search` |
+| "I'm not getting replies." | [job-search.md](./any-ai/job-search.md) | `critique-portfolio` |
+| "I'm wondering about AI product work." | [ai-design-bridge.md](./any-ai/ai-design-bridge.md) | `map-my-skills` |
 
 ## Getting started (no coding needed)
 
-There are three ways in. Pick the one that matches the AI you already use.
+There are three ways in. The first works with any AI, so start there unless you already use one of the other two.
 
-### Use it in Claude Code
-
-1. **Get Claude Code.** It's an app from Anthropic (claude.com). Download it, sign in, and open it.
-2. **Add this collection.** Type this and press enter:
-
-   ```
-   /plugin marketplace add Owl-Listener/design-career-skills
-   ```
-
-3. **Pick what you want.** Type `/plugin`, open the **Discover** tab, tick the plugins you want, and press enter.
-
-### Use it in any AI chat
-
-Each plugin is also written out as one file you can paste into whichever AI you use.
+### In any AI chat: Gemini, ChatGPT, Claude, or another
 
 1. Open the [any-ai](./any-ai/) folder and copy the file for the part you want.
 2. Paste it into a new chat, or attach it.
 3. Type the name of a workflow, for example `start-portfolio`.
 
-The [any-ai README](./any-ai/README.md) says what changes when you work this way.
+If your AI lets you save standing instructions, such as a Gem, a project, or a custom assistant, put the file there and you won't need to paste it again. The [any-ai README](./any-ai/README.md) says what else changes when you work in a chat.
 
-### Use it in Gemini CLI
+### In Gemini CLI
 
-Each plugin is also a Gemini CLI extension. From your project root:
+Each part is also a Gemini CLI extension. From your project root:
 
 ```
 git clone https://github.com/Owl-Listener/design-career-skills /tmp/design-career-skills
@@ -67,26 +39,43 @@ mkdir -p .gemini/extensions
 cp -r /tmp/design-career-skills/.gemini/extensions/. .gemini/extensions/
 ```
 
-## Plugins
+Then ask for a workflow by name, for example "run start-portfolio".
 
-| Plugin | Skills | Commands | What it does |
+### In Claude Code
+
+Each part is also a Claude Code plugin, and the workflows become slash commands.
+
+1. **Add this collection.** Type this and press enter:
+
+   ```
+   /plugin marketplace add Owl-Listener/design-career-skills
+   ```
+
+2. **Pick what you want.** Type `/plugin`, open the **Discover** tab, tick the parts you want, and press enter.
+3. **Run a workflow.** Type its command, for example `/portfolio-builder:start-portfolio`.
+
+## The four parts
+
+| Part | Skills | Workflows | What it does |
 | --- | --- | --- | --- |
 | portfolio-builder | 3 | 1 | Turns past work into a portfolio that shows decisions, including work you can no longer access or cannot show in full. |
 | search-routine | 5 | 3 | Runs the search week by week: a one-page brief, a regular watch for roles, a tracker with reasons, truthful tailored applications, and a routine for rejections. |
 | job-search | 3 | 2 | Critiques your portfolio from the hiring side, runs practice interviews, and helps you talk about a redundancy. |
 | ai-design-bridge | 3 | 1 | Maps your existing skills onto AI product design, plans what to learn, and scopes a first tool to build. |
 
-### All commands
+### All workflows
 
-| Command | What it does |
-| --- | --- |
-| `/portfolio-builder:start-portfolio` | Build a first portfolio from memory: work inventory, project selection, decision records, a confidentiality pass, and a ready-to-publish folder. |
-| `/search-routine:start-search` | Set up the search: a one-page brief, a list of sources to watch, a first list of roles, and a tracker ready to fill. |
-| `/search-routine:weekly-review` | Run the week: tracker updates, new roles against the brief, a look at any rejections, a pattern check every fourth week, and three actions. |
-| `/search-routine:tailor-application` | Prepare one application: advert reading, evidence mapping, a tailored CV and cover note, and a list of every change for you to approve. |
-| `/job-search:critique-portfolio` | Review a portfolio from the hiring side: first-pass read, full read of the strongest project, level calibration, and a ranked fix list. |
-| `/job-search:mock-interview` | Run a practice interview: round selection, live questions with follow-ups, feedback after each answer, and a summary of what to work on. |
-| `/ai-design-bridge:map-my-skills` | Plan a move toward AI product design: skills interview, a transfer map across six areas, a learning path, and a first-tool brief. |
+Type the name in a chat. In Claude Code, type the command.
+
+| In a chat, type | In Claude Code | What it does |
+| --- | --- | --- |
+| `start-portfolio` | `/portfolio-builder:start-portfolio` | Build a first portfolio from memory: work inventory, project selection, decision records, a confidentiality pass, and a ready-to-publish folder. |
+| `start-search` | `/search-routine:start-search` | Set up the search: a one-page brief, a list of sources to watch, a first list of roles, and a tracker ready to fill. |
+| `weekly-review` | `/search-routine:weekly-review` | Run the week: tracker updates, new roles against the brief, a look at any rejections, a pattern check every fourth week, and three actions. |
+| `tailor-application` | `/search-routine:tailor-application` | Prepare one application: advert reading, evidence mapping, a tailored CV and cover note, and a list of every change for you to approve. |
+| `critique-portfolio` | `/job-search:critique-portfolio` | Review a portfolio from the hiring side: first-pass read, full read of the strongest project, level calibration, and a ranked fix list. |
+| `mock-interview` | `/job-search:mock-interview` | Run a practice interview: round selection, live questions with follow-ups, feedback after each answer, and a summary of what to work on. |
+| `map-my-skills` | `/ai-design-bridge:map-my-skills` | Plan a move toward AI product design: skills interview, a transfer map across six areas, a learning path, and a first-tool brief. |
 
 ## What these skills will not do
 
